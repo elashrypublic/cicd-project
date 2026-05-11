@@ -1,6 +1,6 @@
 pipeline {
 
-  agent { label 'docker-sq-tv' }
+  agent { label 'bonus-node' }
 
   environment {
     AWS_REGION = 'us-east-1'
